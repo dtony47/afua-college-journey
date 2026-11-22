@@ -2,7 +2,7 @@
  "title": "Afua's College Journey",
  "intake": "September 2027",
  "interests": "Art · Photography · Geography",
- "updated": "2026-11-15",
+ "updated": "2026-11-22",
  "colleges": [
   {
    "id": "college-1",
@@ -561,6 +561,11 @@
   }
  ],
  "activity": [
+  {
+   "date": "2026-11-22",
+   "who": "Grok Bot",
+   "text": "Weekly briefing: rechecked Aquinas 30 Nov closing date and Access Creative 28 Nov open day (11am–2pm) on college websites; both unchanged. School 7 Dec deadline still unverified. No new bookings or applications recorded this week."
+  },
   {
    "date": "2026-11-15",
    "who": "Grok Bot",
