@@ -2,7 +2,7 @@
  "title": "Afua's College Journey",
  "intake": "September 2027",
  "interests": "Art · Photography · Geography",
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "colleges": [
   {
    "id": "college-1",
@@ -561,6 +561,11 @@
   }
  ],
  "activity": [
+  {
+   "date": "2026-12-06",
+   "who": "Grok Bot",
+   "text": "Weekly briefing: rechecked Xaverian 18 Dec 9am and Loreto 8 Jan 2027 deadlines on college websites; both unchanged. Aquinas 30 Nov closing date has passed with no application recorded. School 7 Dec deadline still unverified. No new bookings or applications recorded this week."
+  },
   {
    "date": "2026-11-29",
    "who": "Grok Bot",
